@@ -133,6 +133,7 @@ Search APIs for giving agents real-time web access.
 - **[Exa](https://exa.ai/)** — Neural search API for web content. Semantic search + keyword. Paid.
 - **[Serper.dev](https://serper.dev/)** — Google Search API for AI agents. Paid.
 - **[Brave Search API](https://brave.com/search/api/)** — Independent search index with AI-ready API. Paid (free tier).
+- **[Desearch Web Search API](https://www.desearch.ai/web-search-api)** - Web search API for AI agents that returns ranked web results as JSON.
 
 ---
 
