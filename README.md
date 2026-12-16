@@ -13,6 +13,7 @@ Cloud-hosted and open-source browsers designed for AI agents.
 - **[Browserbase](https://www.browserbase.com/)** — Cloud browser platform with session replay, stealth mode, and Playwright/Puppeteer support. Paid.
 - **[Browserless](https://www.browserless.io/)** — Scalable headless Chrome in the cloud. Paid.
 - **[APIFY](https://apify.com/)** — Browser automation + web scraping platform. Paid.
+- **[Eased](https://eased.ai/)** — Cloud browsers for AI agents (Chrome, Chromium, Firefox), each in its own Linux sandbox and driven with Playwright or CDP, with a live view where a person can take over for sign-ins. Free sign-up.
 
 ---
 
