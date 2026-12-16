@@ -23,7 +23,7 @@ Model Context Protocol servers that give LLMs (Claude, GPT-4, etc.) direct brows
 - **[Playwright MCP](https://playwright.dev/agents)** — Official Playwright MCP server. Uses accessibility snapshots (not screenshots) for fast, reliable LLM-driven automation. Open-source.
 - **[Steel MCP Server](https://github.com/steel-dev/steel-mcp-server)** — Puppeteer-based MCP server backed by Steel cloud or local Docker. Open-source.
 - **[Anchor Browser MCP](https://anchorbrowser.io/)** — MCP server for Anchor Browser cloud sessions. Handles auth, CAPTCHAs, and concurrent sessions.
-- **[Grip (gripui)](https://gripui.com/go/gh-autonomous-web?to=pricing)** — Local browser automation CLI and stdio MCP server (`com.gripui/grip`) driving Chrome (CDP) and Firefox (WebDriver BiDi) with structured page snapshots (`gripui hud`), numbered action refs (`gripui do <n>`), and mid-run `human-drives`/`agent-drives` handoff for logins, 2FA, and CAPTCHAs. Paid ($129/yr Solo Dev, $499/yr Pro Runner; no free tier). ([GitHub](https://github.com/DO-SAY-GO/gripui))
+- **[Grip (gripui)](https://gripui.com/docs)** — Local browser automation CLI and stdio MCP server (`com.gripui/grip`) driving Chrome (CDP) and Firefox (WebDriver BiDi) with structured page snapshots (`gripui hud`), numbered action refs (`gripui do <n>`), and mid-run `human-drives`/`agent-drives` handoff for logins, 2FA, and CAPTCHAs. Paid ($129/yr Solo Dev, $499/yr Pro Runner; no free tier). ([GitHub](https://github.com/DO-SAY-GO/gripui))
 
 ---
 
