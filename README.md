@@ -23,6 +23,7 @@ Model Context Protocol servers that give LLMs (Claude, GPT-4, etc.) direct brows
 - **[Playwright MCP](https://playwright.dev/agents)** — Official Playwright MCP server. Uses accessibility snapshots (not screenshots) for fast, reliable LLM-driven automation. Open-source.
 - **[Steel MCP Server](https://github.com/steel-dev/steel-mcp-server)** — Puppeteer-based MCP server backed by Steel cloud or local Docker. Open-source.
 - **[Anchor Browser MCP](https://anchorbrowser.io/)** — MCP server for Anchor Browser cloud sessions. Handles auth, CAPTCHAs, and concurrent sessions.
+- **[TinyFish MCP Server](https://github.com/tinyfish-io/tinyfish-mcp-server)** — Hosted MCP server with web search, page fetch, and a web agent that runs multi-step tasks in cloud browsers.
 
 ---
 
@@ -133,6 +134,7 @@ Search APIs for giving agents real-time web access.
 - **[Exa](https://exa.ai/)** — Neural search API for web content. Semantic search + keyword. Paid.
 - **[Serper.dev](https://serper.dev/)** — Google Search API for AI agents. Paid.
 - **[Brave Search API](https://brave.com/search/api/)** — Independent search index with AI-ready API. Paid (free tier).
+- **[TinyFish](https://docs.tinyfish.ai/)** — Search API for AI agents. Returns ranked web, news and research-paper results with each page's text, plus clean page fetch for any URL.
 
 ---
 
