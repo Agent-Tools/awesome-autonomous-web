@@ -13,6 +13,7 @@ Cloud-hosted and open-source browsers designed for AI agents.
 - **[Browserbase](https://www.browserbase.com/)** — Cloud browser platform with session replay, stealth mode, and Playwright/Puppeteer support. Paid.
 - **[Browserless](https://www.browserless.io/)** — Scalable headless Chrome in the cloud. Paid.
 - **[APIFY](https://apify.com/)** — Browser automation + web scraping platform. Paid.
+- **[Ethos](https://ethos-browser.com/)** — Mac browser for AI agents. Each agent works in a persistent persona with stored sign-ins, driven from a CLI; a person can take over live, and outward actions can wait for approval. By application.
 
 ---
 
