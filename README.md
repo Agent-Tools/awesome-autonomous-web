@@ -119,6 +119,7 @@ Computer vision and multimodal approaches to web interaction.
 Intelligent crawlers for data extraction at scale.
 
 - **[FireCrawl](https://www.firecrawl.dev/)** — LLM-ready web crawling and scraping with Markdown output. Paid.
+- **[FetchX](https://fetchx.ai/)** — Web scraping API and web unblocker that returns pages as HTML, markdown, JSON or screenshots. Paid.
 - **[Crawlee](https://crawlee.dev/)** — Open-source web scraping and crawling library by APIFY. Supports Playwright, Puppeteer, Cheerio. Open-source.
 - **[Spider](https://spider.cloud/)** — Fast AI web crawler with agent mode. Paid.
 - **[Reworkd](https://www.reworkd.ai/)** — AI-driven data extraction pipelines. Paid.
