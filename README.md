@@ -134,7 +134,7 @@ Search APIs for giving agents real-time web access.
 - **[Exa](https://exa.ai/)** — Neural search API for web content. Semantic search + keyword. Paid.
 - **[Serper.dev](https://serper.dev/)** — Google Search API for AI agents. Paid.
 - **[Brave Search API](https://brave.com/search/api/)** — Independent search index with AI-ready API. Paid (free tier).
-- **[TinyFish](https://docs.tinyfish.ai/)** — Search API for AI agents. Returns ranked web, news and research-paper results with each page's text, plus clean page fetch for any URL.
+- **[TinyFish](https://docs.tinyfish.ai/)** — Search API for AI agents. Returns ranked web, news and research-paper results as structured JSON, plus a page-fetch API.
 
 ---
 
