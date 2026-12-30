@@ -102,6 +102,7 @@ Datasets and leaderboards for evaluating web agents.
 - **[WorkArena](https://github.com/ServiceNow/WorkArena)** — Benchmark for enterprise web tasks (ServiceNow). Open-source.
 - **[Mind2Web](https://github.com/OSU-NLP-Group/Mind2Web)** — Cross-task, cross-website generalization benchmark. Open-source.
 - **[Bananalyzer](https://github.com/reworkd/bananalyzer)** by Reworkd — Web agent evaluation framework. Open-source.
+- **[TickCUA](https://huggingface.co/sungguk/TickCUA-0.2M)** — Chromium test harness for agents that watch a changing job list and open the right report after its rows move. MIT.
 
 ---
 
