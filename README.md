@@ -13,6 +13,7 @@ Cloud-hosted and open-source browsers designed for AI agents.
 - **[Browserbase](https://www.browserbase.com/)** — Cloud browser platform with session replay, stealth mode, and Playwright/Puppeteer support. Paid.
 - **[Browserless](https://www.browserless.io/)** — Scalable headless Chrome in the cloud. Paid.
 - **[APIFY](https://apify.com/)** — Browser automation + web scraping platform. Paid.
+- **[Oya Browser](https://oyabrowser.com/)** — Real Chrome for AI agents with persistent logins, record-and-replay playbooks, and HIPAA compliance. Free desktop app, paid cloud. ([GitHub](https://github.com/oya-browser/oya-browser))
 
 ---
 
@@ -23,6 +24,7 @@ Model Context Protocol servers that give LLMs (Claude, GPT-4, etc.) direct brows
 - **[Playwright MCP](https://playwright.dev/agents)** — Official Playwright MCP server. Uses accessibility snapshots (not screenshots) for fast, reliable LLM-driven automation. Open-source.
 - **[Steel MCP Server](https://github.com/steel-dev/steel-mcp-server)** — Puppeteer-based MCP server backed by Steel cloud or local Docker. Open-source.
 - **[Anchor Browser MCP](https://anchorbrowser.io/)** — MCP server for Anchor Browser cloud sessions. Handles auth, CAPTCHAs, and concurrent sessions.
+- **[Oya Browser MCP](https://oyabrowser.com/docs/integration/mcp)** — MCP server for Oya Browser with page tools, navigation, and element interaction. Works with Claude Code, Codex, Cursor.
 
 ---
 
