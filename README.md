@@ -15,6 +15,7 @@ Cloud-hosted and open-source browsers designed for AI agents.
 - **[APIFY](https://apify.com/)** — Browser automation + web scraping platform. Paid.
 
 ---
+- [AI Chat Exporter](https://neocortexai.in/ai-chat-exporter) - Privacy-first Chrome extension to export ChatGPT, Claude, Gemini, and DeepSeek conversations to PDF, Markdown, and JSON locally.
 
 ## 🔌 MCP Servers for Browser Automation
 
